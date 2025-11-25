@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/notesListFragment">
+
+    <fragment
+        android:id="@+id/notesListFragment"
+        android:name="com.example.notesapp.presentation.note_list.NotesListFragment"
+        android:label="Notes">
+        <action
+            android:id="@+id/action_notesList_to_noteDetail"
+            app:destination="@id/noteDetailFragment" />
+        <action
+            android:id="@+id/action_notesList_to_addEditNote"
+            app:destination="@id/addEditNoteFragment" />
+    </fragment>
+
+    <!-- Placeholder: Your existing fragments should match these names -->
+    <fragment
+        android:id="@+id/noteDetailFragment"
+        android:name="com.example.notesapp.presentation.note_detail.NoteDetailFragment"
+        android:label="Note Detail">
+        <argument
+            android:name="noteId"
+            app:argType="string"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditNoteFragment"
+        android:name="com.example.notesapp.presentation.add_edit_note.AddEditNoteFragment"
+        android:label="Add/Edit Note">
+        <argument
+            android:name="noteId"
+            app:argType="string"
+            android:defaultValue="@null"/>
+    </fragment>
+
+</navigation>
