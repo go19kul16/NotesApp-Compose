@@ -73,8 +73,7 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    // --- THIS IS THE CHANGE ---
-                    // Set up the navigation host
+                //this is the updated line
                     AppNavigation()
                 }
             }
