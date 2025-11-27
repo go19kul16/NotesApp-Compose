@@ -6,4 +6,4 @@ import dagger.hilt.android.HiltAndroidApp
 @HiltAndroidApp
 class NotesApplication : Application()
 
-//this comment is to check whether git push is working or not
+//this comment is to check whether git push is working or not on Thursday at 11AM
